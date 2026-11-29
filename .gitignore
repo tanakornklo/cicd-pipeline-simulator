@@ -1,0 +1,4 @@
+pipeline_log.csv
+.ipynb_checkpoints/
+__pycache__/
+pipeline_log.txt
